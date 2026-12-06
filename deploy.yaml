@@ -83,6 +83,9 @@
         WOODPECKER_GITHUB_CLIENT: "{{ woodpecker.server.gh.client_id }}"
         WOODPECKER_GITHUB_SECRET: "{{ woodpecker.server.gh.client_secret }}"
         WOODPECKER_AGENT_SECRET: "{{ woodpecker.agent_secret }}"
+        WOODPECKER_GRPC_SECRET: "{{ woodpecker.server.grpc_secret }}"
+        WOODPECKER_MIGRATIONS_ALLOW_LONG: "{{ woodpecker.server.allow_long_migrations }}"
+        WOODPECKER_FORCE_IGNORE_SERVICE_FAILURE: "{{ woodpecker.server.ignore_service_failure }}"
     no_log: true
 
   - name: woodpecker-agent
